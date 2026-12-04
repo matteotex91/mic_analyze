@@ -1,0 +1,16 @@
+{
+  "created_at": "2026-12-04T22:33:00",
+  "duration_s": 60.0,
+  "samples": 1200,
+  "sample_rate_hz": 48000,
+  "step_seconds": 0.05,
+  "window_seconds": 0.20,
+  "mad_multiplier": 4.0,
+  "min_above_median_db": 6.0,
+  "median_rms_dbfs": -58.4,
+  "robust_sigma_db": 1.35,
+  "p95_rms_dbfs": -54.8,
+  "max_rms_dbfs": -51.2,
+  "max_peak_dbfs": -38.6,
+  "threshold_rms_dbfs": -68
+}
